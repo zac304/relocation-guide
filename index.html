@@ -159,35 +159,6 @@ a{color:inherit}
 .fun-sched li{display:grid;gap:2px;font-size:14.5px;line-height:1.35}
 .fun-sched li b{font-weight:600;color:var(--ink)}
 .fun-sched li span{font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--ink-faint);line-height:1.4}
-.calc{background:var(--surface-2);border-left:3px solid var(--amber);padding:24px 26px 26px;border-radius:3px;margin:0 0 40px}
-.calc h4{font-size:17px;margin:0 0 4px}
-.calc .calc-sub{color:var(--ink-faint);font-size:14px;margin:0 0 18px}
-.calc-mode{display:flex;gap:8px;margin:0 0 18px;flex-wrap:wrap}
-.cm{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;background:transparent;border:1px solid var(--line-strong);color:var(--ink-faint);padding:8px 13px;border-radius:3px;cursor:pointer}
-.cm.on{background:var(--amber-bright);border-color:var(--amber-bright);color:#16130C}
-.cm:focus-visible{outline:2px solid var(--amber-bright);outline-offset:2px}
-.calc-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:14px}
-.cf{display:flex;flex-direction:column;gap:5px;position:relative}
-.cf span{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
-.cf input,.cf select{font-family:var(--display);font-size:17px;font-weight:600;color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:3px;padding:10px 12px;width:100%;-moz-appearance:textfield}
-.cf input::-webkit-outer-spin-button,.cf input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.cf i{position:absolute;right:12px;bottom:12px;font-style:normal;color:var(--ink-faint);font-size:14px;pointer-events:none}
-.cf input:focus-visible,.cf select:focus-visible{outline:2px solid var(--amber-bright);outline-offset:1px}
-.calc-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:18px}
-.calc-big{font-family:var(--display);font-weight:800;font-size:38px;letter-spacing:-.025em;font-variant-numeric:tabular-nums;color:var(--ink);line-height:1}
-.calc-big-lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
-.calc-break{display:grid;gap:7px;margin:0 0 18px;max-width:370px}
-.calc-break div{display:flex;justify-content:space-between;gap:16px;font-size:14.5px;color:var(--ink-soft);border-bottom:1px dotted var(--line-strong);padding-bottom:6px}
-.calc-break b{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
-.calc-fine{margin:18px 0 0;font-size:12.5px;color:var(--ink-faint);line-height:1.5}
-@media(max-width:560px){.calc{padding:20px 18px 22px}.calc-big{font-size:32px}}
-.calc-out{margin-top:20px;padding-top:18px;border-top:1px solid var(--line-strong)}
-.calc-stats{display:flex;gap:30px;flex-wrap:wrap;margin-bottom:14px}
-.calc-stat b{display:block;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:var(--ink)}
-.calc-stat span{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
-.calc-note{color:var(--ink-soft);font-size:15px;line-height:1.5;margin:0}
-.calc-cta{margin:14px 0 0;font-size:14.5px;color:var(--ink-soft)}
-.calc-cta a{color:var(--amber);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .week-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:16px}
 .week-col{background:var(--surface);padding:22px 22px 24px}
 .week-col h4{font-family:var(--display);font-size:16.5px;margin:0 0 4px}
@@ -497,17 +468,17 @@ img.mark{height:46px;width:auto;flex:none;display:block;border-radius:0;backgrou
     </div>
 
     <div class="market">
-      <div class="m-month" style="grid-column:1/-1;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);">December 2026 market update &middot; refreshed monthly</div>
-      <div><div class="m-val">$182</div><div class="m-lab">Median asking price per square foot</div></div>
-      <div><div class="m-val">$275k&ndash;$310k</div><div class="m-lab">Where 3&ndash;bedroom houses start</div></div>
-      <div><div class="m-val">48%</div><div class="m-lab">Of listings have cut their price</div></div>
-      <p class="market-note">Pocatello MLS, 10 December 2026 &mdash; 252 active single&ndash;family listings in Pocatello and Chubbuck. Manufactured homes in parks are left out of the price per square foot. These are asking prices, not what homes sold for. The numbers move, so text me for what&rsquo;s closing this week and for current numbers on any area below.</p>
+      <div class="m-month" data-content="month_label" style="grid-column:1/-1;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);">December 2026 market update &middot; refreshed monthly</div>
+      <div><div class="m-val" data-content="stat1_value">$182</div><div class="m-lab" data-content="stat1_label">Median asking price per square foot</div></div>
+      <div><div class="m-val" data-content="stat2_value">$275k&ndash;$310k</div><div class="m-lab" data-content="stat2_label">Where 3&ndash;bedroom houses start</div></div>
+      <div><div class="m-val" data-content="stat3_value">48%</div><div class="m-lab" data-content="stat3_label">Of listings have cut their price</div></div>
+      <p class="market-note" data-content="market_note">Pocatello MLS, 10 December 2026 &mdash; 252 active single&ndash;family listings in Pocatello and Chubbuck. Manufactured homes in parks are left out of the price per square foot. These are asking prices, not what homes sold for. The numbers move, so text me for what&rsquo;s closing this week and for current numbers on any area below.</p>
     </div>
 
     <div class="section-label">What your money buys</div>
     <p class="read" style="color:var(--ink-soft);">Sizes below are the median for homes actually asking that price right now &mdash; half are bigger, half are smaller. It&rsquo;s a better answer to &ldquo;what can I get for my budget&rdquo; than any average.</p>
 
-    <div class="ladder">
+    <div class="ladder" id="ladder">
       <div class="lad-row lad-head"><span>Asking price</span><span>Typical size</span><span>Beds / baths</span></div>
       <div class="lad-row"><span class="lad-p">$165k&ndash;$200k</span><span>920 sq ft</span><span>2 / 1</span></div>
       <div class="lad-row"><span class="lad-p">$205k&ndash;$300k</span><span>1,410 sq ft</span><span>3 / 1</span></div>
@@ -520,38 +491,18 @@ img.mark{height:46px;width:auto;flex:none;display:block;border-radius:0;backgrou
       <div class="lad-row"><span class="lad-p">$995k and up</span><span>4,690 sq ft</span><span>4 / 4</span></div>
     </div>
 
-    <p class="read" style="color:var(--ink-soft);margin-top:18px;">Here&rsquo;s the part that surprises people moving in from a bigger market: the price per square foot barely moves between $165,000 and $700,000. Asking prices sit between about $170 and $185 a square foot the whole way up. In Pocatello, paying more mostly buys you <em>more house</em> &mdash; not a different class of house. It only starts climbing past $700,000.</p>
+    <p class="read" style="color:var(--ink-soft);margin-top:14px;">Want the real list at your number? <a href="sms:+12082442554" style="color:var(--amber);font-weight:600;text-decoration:underline;text-underline-offset:3px;">Text me at 208-244-2554</a> and I&rsquo;ll send what&rsquo;s actually on the market this week.</p>
+
+    <p class="read" data-content="ppsf_text" style="color:var(--ink-soft);margin-top:18px;">Here&rsquo;s the part that surprises people moving in from a bigger market: the price per square foot barely moves between $165,000 and $700,000. Asking prices sit between about $170 and $185 a square foot the whole way up. In Pocatello, paying more mostly buys you <em>more house</em> &mdash; not a different class of house. It only starts climbing past $700,000.</p>
 
     <div class="idaho-box" style="margin-top:26px;margin-bottom:40px;">
-      <h4>Before you get excited about a five&ndash;figure price</h4>
-      <p style="font-size:15.5px;color:var(--ink-soft);margin:0;">Nearly every Pocatello and Chubbuck listing under $100,000 is a manufactured or mobile home in a park &mdash; 25 of 26 in December, mostly 700 to 1,100 square feet, with lot rent owed monthly on top of the purchase price. They finance differently than a stick&ndash;built house, so talk to a lender before you fall in love with one. The least expensive conventional house on the market in December was $165,000 &mdash; two bedrooms, one bath, about 900 square feet &mdash; and only five conventional houses in Pocatello and Chubbuck were listed under $200,000. Three&ndash;bedroom houses start around $275,000, and a quarter of them ask under $310,000.</p>
+      <h4 data-content="under100k_title">Before you get excited about a five&ndash;figure price</h4>
+      <p data-content="under100k_text" style="font-size:15.5px;color:var(--ink-soft);margin:0;">Nearly every Pocatello and Chubbuck listing under $100,000 is a manufactured or mobile home in a park &mdash; 25 of 26 in December, mostly 700 to 1,100 square feet, with lot rent owed monthly on top of the purchase price. They finance differently than a stick&ndash;built house, so talk to a lender before you fall in love with one. The least expensive conventional house on the market in December was $165,000 &mdash; two bedrooms, one bath, about 900 square feet &mdash; and only five conventional houses in Pocatello and Chubbuck were listed under $200,000. Three&ndash;bedroom houses start around $275,000, and a quarter of them ask under $310,000.</p>
     </div>
 
     <div class="idaho-box" style="margin-bottom:40px;">
-      <h4>Asking price is not what people pay</h4>
-      <p style="font-size:15.5px;color:var(--ink-soft);margin:0;">The number on a listing is the seller&rsquo;s opening offer, not the price. Of the 252 homes for sale in December, 48% have already cut their price, by about 5% on average &mdash; so on a lot of what you will look at, there is room. Ask me for the sold comps on any house you like, so your offer is built on what buyers actually paid, not what the seller hopes for.</p>
-    </div>
-
-    <div class="calc" id="calcBox">
-      <h4>What would it actually cost you a month?</h4>
-      <p class="calc-sub">Bannock County tax rates and this week&rsquo;s going mortgage rate, already filled in. Change any of it.</p>
-
-      <div class="calc-mode" role="group" aria-label="What to start from">
-        <button type="button" class="cm on" data-mode="price">Start from a price</button>
-        <button type="button" class="cm" data-mode="pay">Start from a monthly payment</button>
-      </div>
-
-      <div class="calc-fields">
-        <label class="cf" id="fPrice"><span>Home price</span><input type="text" inputmode="numeric" id="cPrice" value="350,000"></label>
-        <label class="cf" id="fPay" hidden><span>Monthly payment</span><input type="text" inputmode="numeric" id="cPay" value="2,400"></label>
-        <label class="cf"><span>Down payment</span><input type="number" id="cDown" value="10" min="0" max="100" step="0.5"><i>%</i></label>
-        <label class="cf"><span>Interest rate</span><input type="number" id="cRate" value="7.21" min="0" max="25" step="0.01"><i>%</i></label>
-        <label class="cf"><span>Loan length</span><select id="cTerm"><option value="30">30 years</option><option value="15">15 years</option></select></label>
-      </div>
-
-      <div class="calc-out" id="calcOut" aria-live="polite"></div>
-
-      <p class="calc-fine">An estimate, not a quote and not a pre-approval. Property tax is figured at 0.97% of the price a year &mdash; the Idaho State Tax Commission's 2025 average rate for urban Bannock County. It is applied to the full price, so it runs high for anyone who qualifies for Idaho's homeowner's exemption and insurance at a rough 0.4% &mdash; both move with the address and with you. Mortgage insurance is added at 0.6% a year whenever the down payment is under 20%, and it comes off later. The 7.21% starting rate is Freddie Mac's national 30-year average as of 3 December 2026 and will not be your rate. Get a real number from a lender before you count on any of this.</p>
+      <h4 data-content="pricecut_title">Asking price is not what people pay</h4>
+      <p data-content="pricecut_text" style="font-size:15.5px;color:var(--ink-soft);margin:0;">The number on a listing is the seller&rsquo;s opening offer, not the price. Of the 252 homes for sale in December, 48% have already cut their price, by about 5% on average &mdash; so on a lot of what you will look at, there is room. Ask me for the sold comps on any house you like, so your offer is built on what buyers actually paid, not what the seller hopes for.</p>
     </div>
 
     <div class="section-label">Schools</div>
@@ -1440,130 +1391,50 @@ try { GATE_TEST = new URLSearchParams(location.search).get('gate') === '1'; } ca
   window.addEventListener('appinstalled', done);
 })();
 
-/* ---------- what would it cost you a month ---------- */
+/* ---------- market numbers from the Guide Content sheet ----------
+   The numbers above are built into the page. On load the page asks the
+   Guide Leads web app for what's in the "Guide Content" Google Sheet and
+   swaps it in, so a monthly update is a sheet edit, not a redeploy.
+   If the sheet can't be reached, the built-in numbers stay. */
 (function () {
-  var box = document.getElementById('calcBox');
-  if (!box) return;
-  var g = function (id) { return document.getElementById(id); };
-  var priceIn = g('cPrice'), payIn = g('cPay'), downIn = g('cDown'),
-      rateIn = g('cRate'), termIn = g('cTerm'), out = g('calcOut'),
-      fPrice = g('fPrice'), fPay = g('fPay');
-  var mode = 'price';
+  var SRC = LEADS_SHEET_URL + '?content=1';
+  var KEY = 'lsi_content';
 
-  var TAX = 0.0097;  /* Idaho State Tax Commission 2025 average urban rate, Bannock County */
-  var INS = 0.004;   /* homeowner's insurance, rough share of value per year */
-  var PMI = 0.006;   /* mortgage insurance per year on the loan, under 20% down */
-
-  var BANDS = [
-    { max: 160000, mobile: true,
-      note: 'At that price almost everything listed is a manufactured or mobile home in a park, and lot rent is owed every month on top. They finance differently to a stick-built house, so talk to a lender early.' },
-    { max: 202000, sqft: 920, beds: '2 / 1',
-      note: 'The thin end of the conventional market. Older and smaller, and only a handful in the city at a time.' },
-    { max: 300000, sqft: 1410, beds: '3 / 1',
-      note: 'Entry-level houses, mostly older stock closer to the middle of town.' },
-    { max: 400000, sqft: 1820, beds: '4 / 2',
-      note: 'The middle of the Pocatello market, and the widest choice you will have at any price.' },
-    { max: 500000, sqft: 2680, beds: '4 / 3',
-      note: 'Bigger and newer, a good deal of it up on the benches.' },
-    { max: 600000, sqft: 3130, beds: '5 / 3',
-      note: 'Room to spread out, mostly in the newer subdivisions.' },
-    { max: 712000, sqft: 3500, beds: '4 / 3',
-      note: 'Choice starts narrowing here. Think around fifteen on the market at once.' },
-    { max: 800000, sqft: 3520, beds: '4 / 3',
-      note: 'Around fifteen at any given time.' },
-    { max: 900000, sqft: 3940, beds: '5 / 3',
-      note: 'Usually single digits citywide.' },
-    { max: Infinity, sqft: 4690, beds: '4 / 4',
-      note: 'Acreage, a view, or both. Fewer than ten listed in December, running up past $2 million.' }
-  ];
-
-  function num(v) { var n = parseFloat(String(v).replace(/[^0-9.]/g, '')); return isFinite(n) ? n : 0; }
-  function group(n) { return Math.round(n).toLocaleString('en-US'); }
-  function money(n) { return '$' + group(n); }
-  function band(n) { for (var i = 0; i < BANDS.length; i++) { if (n < BANDS[i].max) return BANDS[i]; } return BANDS[BANDS.length - 1]; }
-  function row(k, v) { return '<div><span>' + k + '</span><b>' + v + '</b></div>'; }
-
-  function calc() {
-    var d = Math.min(Math.max(num(downIn.value), 0), 100) / 100;
-    var r = num(rateIn.value) / 100 / 12;
-    var n = num(termIn.value) * 12;
-    if (!n) return;
-    var k = r > 0 ? r / (1 - Math.pow(1 + r, -n)) : 1 / n;
-    var pmiM = d < 0.2 ? PMI / 12 : 0;
-    var price, payment;
-
-    if (mode === 'price') {
-      price = num(priceIn.value);
-      payment = price * (1 - d) * (k + pmiM) + price * (TAX + INS) / 12;
-    } else {
-      var want = num(payIn.value);
-      var denom = (1 - d) * (k + pmiM) + (TAX + INS) / 12;
-      price = denom > 0 ? want / denom : 0;
-      payment = want;
-    }
-
-    var loan = price * (1 - d);
-    var pi = loan * k;
-    var tax = price * TAX / 12;
-    var ins = price * INS / 12;
-    var mi = loan * pmiM;
-    var b = band(price);
-
-    var html = '<div class="calc-head">';
-    if (mode === 'price') {
-      html += '<div class="calc-big">' + money(payment) + '</div><div class="calc-big-lab">A month, all in</div>';
-    } else {
-      html += '<div class="calc-big">' + money(price) + '</div><div class="calc-big-lab">Roughly the price that fits</div>';
-    }
-    html += '</div>';
-
-    html += '<div class="calc-break">'
-      + row('Principal &amp; interest', money(pi))
-      + row('Property tax', money(tax))
-      + row('Home insurance', money(ins))
-      + (mi > 0 ? row('Mortgage insurance', money(mi)) : '')
-      + row('Cash down', money(price * d))
-      + row('Amount borrowed', money(loan))
-      + '</div>';
-
-    if (!b.mobile) {
-      html += '<div class="calc-stats">'
-        + '<div class="calc-stat"><b>' + group(b.sqft) + '</b><span>Typical size, sq ft</span></div>'
-        + '<div class="calc-stat"><b>' + b.beds + '</b><span>Beds / baths</span></div>'
-        + '</div>';
-    }
-    html += '<p class="calc-note">' + b.note + '</p>';
-    html += '<p class="calc-cta">Want the real list at that number? '
-      + '<a href="tel:+12082442554">Text me at 208-244-2554</a> '
-      + 'and I will send what is actually on the market this week.</p>';
-
-    out.innerHTML = html;
-  }
-
-  function reformat(input) {
-    var v = num(input.value);
-    if (v) input.value = group(v);
-  }
-
-  [priceIn, payIn, downIn, rateIn].forEach(function (i) {
-    i.addEventListener('input', calc);
-  });
-  [priceIn, payIn].forEach(function (i) {
-    i.addEventListener('blur', function () { reformat(i); calc(); });
-  });
-  termIn.addEventListener('change', calc);
-
-  box.querySelectorAll('.cm').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      mode = btn.getAttribute('data-mode');
-      box.querySelectorAll('.cm').forEach(function (b2) { b2.classList.toggle('on', b2 === btn); });
-      fPrice.hidden = mode !== 'price';
-      fPay.hidden = mode !== 'pay';
-      calc();
+  function apply(data) {
+    if (!data || !data.settings) return;
+    var s = data.settings;
+    document.querySelectorAll('[data-content]').forEach(function (el) {
+      var v = s[el.getAttribute('data-content')];
+      if (typeof v === 'string' && v.trim()) el.textContent = v.trim();
     });
-  });
+    var rows = (data.ladder || []).filter(function (r) { return r && r[0]; });
+    var lad = document.getElementById('ladder');
+    if (lad && rows.length) {
+      lad.querySelectorAll('.lad-row:not(.lad-head)').forEach(function (r) { r.remove(); });
+      rows.forEach(function (r) {
+        var row = document.createElement('div');
+        row.className = 'lad-row';
+        [r[0], r[1], r[2]].forEach(function (v, i) {
+          var sp = document.createElement('span');
+          if (i === 0) sp.className = 'lad-p';
+          sp.textContent = String(v == null ? '' : v);
+          row.appendChild(sp);
+        });
+        lad.appendChild(row);
+      });
+    }
+  }
 
-  calc();
+  try { apply(JSON.parse(localStorage.getItem(KEY) || 'null')); } catch (e) {}
+
+  fetch(SRC, { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) {
+      if (!data || !data.settings) return;
+      apply(data);
+      try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+    })
+    .catch(function () {});
 })();
 </script>
 </body>
